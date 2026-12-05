@@ -29,7 +29,7 @@ El mapa es una referencia para construir: no pone las zonas en el juego por vos.
 
 ## Ciudades
 
-**83 ciudades** en 34 países, listas para explorar en el navegador sin instalar nada:
+**99 ciudades** en 38 países, listas para explorar en el navegador sin instalar nada:
 
 **https://osyanne.github.io/CitiesSkylines2-osm-toolkit/**
 
@@ -42,6 +42,7 @@ El mapa es una referencia para construir: no pone las zonas en el juego por vos.
 | Amersfoort | Países Bajos | Zonificación |
 | Amsterdam | Países Bajos | Zonificación |
 | Antwerp | Bélgica | Zonificación |
+| Asunción | Paraguay | Zonificación |
 | Atlanta, GA | EE. UU. | Zonificación |
 | Bacău | Rumania | Zonificación |
 | Beverlo | Bélgica | Zonificación |
@@ -52,16 +53,21 @@ El mapa es una referencia para construir: no pone las zonas en el juego por vos.
 | Butterworth, Penang | Malasia | Zonificación |
 | Cagayan de Oro | Filipinas | Zonificación |
 | Cardiff | Reino Unido | Zonificación |
+| Carlsbad, CA | EE. UU. | Zonificación |
 | Carmel, IN | EE. UU. | Zonificación |
 | Charleston, SC | EE. UU. | Zonificación |
+| Chattanooga, TN | EE. UU. | Zonificación |
 | Chicago, IL | EE. UU. | Zonificación, calles, servicios |
 | Chișinău | Moldavia | Zonificación |
 | Cincinnati, OH | EE. UU. | Zonificación |
 | Clermont-Ferrand | Francia | Zonificación |
+| Coimbra | Portugal | Zonificación |
 | Denizli | Turquía | Zonificación |
 | Denton, TX | EE. UU. | Zonificación |
 | Detroit, MI | EE. UU. | Zonificación |
+| Dortmund | Alemania | Zonificación |
 | Drammen | Noruega | Zonificación |
+| Dublin | Irlanda | Zonificación |
 | Edinburgh | Reino Unido | Zonificación |
 | Elche | España | Zonificación |
 | Fayetteville, NC | EE. UU. | Zonificación |
@@ -81,6 +87,7 @@ El mapa es una referencia para construir: no pone las zonas en el juego por vos.
 | La Plata | Argentina | Zonificación, huellas de edificios de Google |
 | Lafayette, IN | EE. UU. | Zonificación |
 | Leipzig | Alemania | Zonificación |
+| Lisbon | Portugal | Zonificación |
 | Little Rock, AR | EE. UU. | Zonificación |
 | Ljubljana | Eslovenia | Zonificación |
 | Łódź | Polonia | Zonificación |
@@ -89,12 +96,17 @@ El mapa es una referencia para construir: no pone las zonas en el juego por vos.
 | Madison, WI | EE. UU. | Zonificación |
 | Mafra, SC | Brasil | Zonificación, huellas de edificios de Google |
 | Málaga | España | Zonificación |
+| Marrakech | Marruecos | Zonificación |
 | Marseille | Francia | Zonificación |
 | Milan | Italia | Zonificación |
 | Minneapolis, MN | EE. UU. | Zonificación, calles, servicios, transporte, zonificación oficial, infraestructura |
 | Munich | Alemania | Zonificación |
 | Nærbø | Noruega | Zonificación |
 | New York, NY | EE. UU. | Zonificación |
+| Newcastle, NSW | Australia | Zonificación |
+| Nuremberg | Alemania | Zonificación |
+| Opole | Polonia | Zonificación |
+| Orlândia, SP | Brasil | Zonificación |
 | Ottawa, ON | Canadá | Zonificación |
 | Petah Tikva | Israel | Zonificación |
 | Philadelphia, PA | EE. UU. | Zonificación |
@@ -106,12 +118,15 @@ El mapa es una referencia para construir: no pone las zonas en el juego por vos.
 | Roscommon | Irlanda | Zonificación |
 | Róterdam | Países Bajos | Zonificación |
 | Sacramento, CA | EE. UU. | Zonificación |
+| San José de las Matas | República Dominicana | Zonificación |
+| Santo André | Brasil | Zonificación |
 | Scranton, PA | EE. UU. | Zonificación |
 | Seattle, WA | EE. UU. | Zonificación |
 | Sídney | Australia | Zonificación |
 | Singapur | Singapur | Zonificación |
 | Sioux Falls, SD | EE. UU. | Zonificación |
 | St. Louis, MO | EE. UU. | Zonificación |
+| Stavanger | Noruega | Zonificación |
 | Timișoara | Rumania | Zonificación |
 | Toronto, ON | Canadá | Zonificación |
 | Trondheim | Noruega | Zonificación |
@@ -119,6 +134,7 @@ El mapa es una referencia para construir: no pone las zonas en el juego por vos.
 | Valparaíso | Chile | Zonificación, huellas de edificios de Google |
 | Vancouver, BC | Canadá | Zonificación |
 | Wrocław | Polonia | Zonificación |
+| Yekaterinburg | Rusia | Zonificación |
 | Yogyakarta | Indonesia | Zonificación |
 | Zürich | Suiza | Zonificación |
 
@@ -259,7 +275,7 @@ de OSM. La primera vez suma ~30-60 s por la descarga del PBF.
 
 ## ¿Qué hace este toolkit?
 
-Un toolkit modular que extrae datos reales de OpenStreetMap y los renderiza en un mapa dark-mode interactivo (MapLibre GL, dibujado con la GPU desde teselas vectoriales). Zonificación, calles y servicios salen de extractos PBF de Geofabrik, y transporte e infraestructura de la API de Overpass (ver [Fuente de datos](#fuente-de-datos-pbf-u-overpass)). Sirve como referencia visual para construir ciudades reales 1:1 en Cities: Skylines 2. Todas las ciudades tienen zonificación, y Minneapolis tiene seis módulos con unos 300k features. Entre las 83 ciudades suman unos 7,83M features.
+Un toolkit modular que extrae datos reales de OpenStreetMap y los renderiza en un mapa dark-mode interactivo (MapLibre GL, dibujado con la GPU desde teselas vectoriales). Zonificación, calles y servicios salen de extractos PBF de Geofabrik, y transporte e infraestructura de la API de Overpass (ver [Fuente de datos](#fuente-de-datos-pbf-u-overpass)). Sirve como referencia visual para construir ciudades reales 1:1 en Cities: Skylines 2. Todas las ciudades tienen zonificación, y Minneapolis tiene seis módulos con unos 300k features. Entre las 99 ciudades suman unos 8,88M features.
 
 ### 🗺 Módulo Zonificación
 Clasifica todos los polígonos de edificios en los **11 tipos de zona oficiales de Cities: Skylines 2** (Low/Medium/High Density Housing, Medium Density Row Housing, Mixed Housing, Low Rent Housing, Low/High Density Business, Low/High Density Offices, Industrial Manufacturing). 190.093 polígonos en el bbox de Minneapolis.
@@ -553,8 +569,8 @@ docs/
 
 | | |
 |---|---|
-| **Módulos** | Zonificación en las 83 ciudades. Calles y servicios en Minneapolis y Chicago. Transporte, zonificación oficial e infraestructura en Minneapolis. Huellas de edificios de Google en Mafra, Valparaíso y La Plata. |
-| **Bounding box** | 83 ciudades, ver `cities.json` |
+| **Módulos** | Zonificación en las 99 ciudades. Calles y servicios en Minneapolis y Chicago. Transporte, zonificación oficial e infraestructura en Minneapolis. Huellas de edificios de Google en Mafra, Valparaíso y La Plata. |
+| **Bounding box** | 99 ciudades, ver `cities.json` |
 | **Features totales** | ~7,25M entre todas las ciudades (~6,83M de zonificación) |
 | **Tests** | 600+, corren en cada pull request y cada push a `main`, ver el badge de arriba |
 | **Última extracción** | Depende de la ciudad, ver cada `manifest.json` |
@@ -662,6 +678,22 @@ Salvo las primeras, cada ciudad del sitio está porque alguien la pidió.
 | Abu Dhabi | [@abdullamohdalshateri-lgtm](https://github.com/abdullamohdalshateri-lgtm) |
 | Nærbø | [@erikueland95-cmd](https://github.com/erikueland95-cmd) |
 | Petah Tikva | [@inon053838-tech](https://github.com/inon053838-tech) |
+| Carlsbad, CA | [@cptjohnnyo](https://github.com/cptjohnnyo) |
+| Dublin | [@EoghanGibbons](https://github.com/EoghanGibbons) |
+| San José de las Matas | [@MrAntontv](https://github.com/MrAntontv) |
+| Nuremberg | [@Killerken41](https://github.com/Killerken41) |
+| Stavanger | [@JackRyker](https://github.com/JackRyker) |
+| Santo André | [@MateusNasc22](https://github.com/MateusNasc22) |
+| Dortmund | [@Weetzel934](https://github.com/Weetzel934) |
+| Marrakech | [@elhkhaw1-ship-it](https://github.com/elhkhaw1-ship-it) |
+| Asunción | [@carcareo](https://github.com/carcareo) |
+| Newcastle, NSW | [@jkyeoman](https://github.com/jkyeoman) |
+| Lisbon | [@davidalbertonogueira](https://github.com/davidalbertonogueira) |
+| Yekaterinburg | [@DandelionDanil](https://github.com/DandelionDanil) |
+| Coimbra | [@andrepcg](https://github.com/andrepcg) |
+| Opole | [@juzek1000](https://github.com/juzek1000) |
+| Chattanooga, TN | [@tacosauseman101](https://github.com/tacosauseman101) |
+| Orlândia, SP | [@Thiago19984](https://github.com/Thiago19984) |
 
 La herramienta y sus datos son gratis. Si te sirve, podés apoyarla en
 [Ko-fi](https://ko-fi.com/osyanne) (aporte único),

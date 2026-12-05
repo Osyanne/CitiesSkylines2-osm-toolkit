@@ -1,0 +1,19 @@
+{
+  "modules": {
+    "zoning": {
+      "hash": "37faf447",
+      "features": 85788,
+      "file": "datos_zonificacion.json"
+    }
+  },
+  "generated_at": "2026-12-05T00:59:31.250473+00:00",
+  "tiles": {
+    "path": "tiles",
+    "hash": "997fe828",
+    "minzoom": 9,
+    "maxzoom": 14,
+    "layers": [
+      "zoning"
+    ]
+  }
+}

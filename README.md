@@ -29,7 +29,7 @@ The map is a reference to build from: it doesn't place zones in the game for you
 
 ## Cities
 
-**83 cities** across 34 countries, ready to explore in the browser with nothing to install:
+**99 cities** across 38 countries, ready to explore in the browser with nothing to install:
 
 **https://osyanne.github.io/CitiesSkylines2-osm-toolkit/**
 
@@ -42,6 +42,7 @@ The map is a reference to build from: it doesn't place zones in the game for you
 | Amersfoort | Netherlands | Zoning |
 | Amsterdam | Netherlands | Zoning |
 | Antwerp | Belgium | Zoning |
+| Asunción | Paraguay | Zoning |
 | Atlanta, GA | USA | Zoning |
 | Bacău | Romania | Zoning |
 | Beverlo | Belgium | Zoning |
@@ -52,16 +53,21 @@ The map is a reference to build from: it doesn't place zones in the game for you
 | Butterworth, Penang | Malaysia | Zoning |
 | Cagayan de Oro | Philippines | Zoning |
 | Cardiff | United Kingdom | Zoning |
+| Carlsbad, CA | USA | Zoning |
 | Carmel, IN | USA | Zoning |
 | Charleston, SC | USA | Zoning |
+| Chattanooga, TN | USA | Zoning |
 | Chicago, IL | USA | Zoning, roads, services |
 | Chișinău | Moldova | Zoning |
 | Cincinnati, OH | USA | Zoning |
 | Clermont-Ferrand | France | Zoning |
+| Coimbra | Portugal | Zoning |
 | Denizli | Türkiye | Zoning |
 | Denton, TX | USA | Zoning |
 | Detroit, MI | USA | Zoning |
+| Dortmund | Germany | Zoning |
 | Drammen | Norway | Zoning |
+| Dublin | Ireland | Zoning |
 | Edinburgh | United Kingdom | Zoning |
 | Elche | Spain | Zoning |
 | Fayetteville, NC | USA | Zoning |
@@ -81,6 +87,7 @@ The map is a reference to build from: it doesn't place zones in the game for you
 | La Plata | Argentina | Zoning, Google building footprints |
 | Lafayette, IN | USA | Zoning |
 | Leipzig | Germany | Zoning |
+| Lisbon | Portugal | Zoning |
 | Little Rock, AR | USA | Zoning |
 | Ljubljana | Slovenia | Zoning |
 | Łódź | Poland | Zoning |
@@ -89,12 +96,17 @@ The map is a reference to build from: it doesn't place zones in the game for you
 | Madison, WI | USA | Zoning |
 | Mafra, SC | Brazil | Zoning, Google building footprints |
 | Málaga | Spain | Zoning |
+| Marrakech | Morocco | Zoning |
 | Marseille | France | Zoning |
 | Milan | Italy | Zoning |
 | Minneapolis, MN | USA | Zoning, roads, services, transit, official zoning, infrastructure |
 | Munich | Germany | Zoning |
 | Nærbø | Norway | Zoning |
 | New York, NY | USA | Zoning |
+| Newcastle, NSW | Australia | Zoning |
+| Nuremberg | Germany | Zoning |
+| Opole | Poland | Zoning |
+| Orlândia, SP | Brazil | Zoning |
 | Ottawa, ON | Canada | Zoning |
 | Petah Tikva | Israel | Zoning |
 | Philadelphia, PA | USA | Zoning |
@@ -106,11 +118,14 @@ The map is a reference to build from: it doesn't place zones in the game for you
 | Roscommon | Ireland | Zoning |
 | Rotterdam | Netherlands | Zoning |
 | Sacramento, CA | USA | Zoning |
+| San José de las Matas | Dominican Republic | Zoning |
+| Santo André | Brazil | Zoning |
 | Scranton, PA | USA | Zoning |
 | Seattle, WA | USA | Zoning |
 | Singapore | Singapore | Zoning |
 | Sioux Falls, SD | USA | Zoning |
 | St. Louis, MO | USA | Zoning |
+| Stavanger | Norway | Zoning |
 | Sydney | Australia | Zoning |
 | Timișoara | Romania | Zoning |
 | Toronto, ON | Canada | Zoning |
@@ -119,6 +134,7 @@ The map is a reference to build from: it doesn't place zones in the game for you
 | Valparaíso | Chile | Zoning, Google building footprints |
 | Vancouver, BC | Canada | Zoning |
 | Wrocław | Poland | Zoning |
+| Yekaterinburg | Russia | Zoning |
 | Yogyakarta | Indonesia | Zoning |
 | Zürich | Switzerland | Zoning |
 
@@ -259,7 +275,7 @@ infrastructure. First-run adds ~30-60 sec for the PBF download.
 
 ## What This Does
 
-A modular toolkit that extracts real-world data from OpenStreetMap and renders it on an interactive dark-mode map (MapLibre GL, drawn from vector tiles on the GPU). Zoning, roads and services come from Geofabrik PBF extracts, and transit and infrastructure from the Overpass API (see [Data source](#data-source-pbf-or-overpass)). Built as a reference layer for players recreating real cities 1:1 in Cities: Skylines 2. Every city has zoning, and Minneapolis has six modules with about 300k features. The 83 cities add up to about 7.83M features.
+A modular toolkit that extracts real-world data from OpenStreetMap and renders it on an interactive dark-mode map (MapLibre GL, drawn from vector tiles on the GPU). Zoning, roads and services come from Geofabrik PBF extracts, and transit and infrastructure from the Overpass API (see [Data source](#data-source-pbf-or-overpass)). Built as a reference layer for players recreating real cities 1:1 in Cities: Skylines 2. Every city has zoning, and Minneapolis has six modules with about 300k features. The 99 cities add up to about 8.88M features.
 
 ### 🗺 Zoning Module
 Classifies all building polygons into the **11 official Cities: Skylines 2 zone types** (Low/Medium/High Density Housing, Medium Density Row Housing, Mixed Housing, Low Rent Housing, Low/High Density Business, Low/High Density Offices, Industrial Manufacturing). 190,093 polygons in the Minneapolis bbox.
@@ -548,8 +564,8 @@ docs/
 
 | | |
 |---|---|
-| **Modules** | Zoning in all 83 cities. Roads and services in Minneapolis and Chicago. Transit, official zoning and infrastructure in Minneapolis. Google building footprints in Mafra, Valparaíso and La Plata. |
-| **Bounding box** | 83 cities, see `cities.json` |
+| **Modules** | Zoning in all 99 cities. Roads and services in Minneapolis and Chicago. Transit, official zoning and infrastructure in Minneapolis. Google building footprints in Mafra, Valparaíso and La Plata. |
+| **Bounding box** | 99 cities, see `cities.json` |
 | **Total features** | ~7.25M across all cities (~6.83M of them zoning) |
 | **Tests** | 600+, run on every pull request and push to `main`, see the badge at the top |
 | **Last extracted** | Varies per city, see each `manifest.json` |
@@ -657,6 +673,22 @@ Every city on the site past the first few is here because someone asked for it.
 | Abu Dhabi | [@abdullamohdalshateri-lgtm](https://github.com/abdullamohdalshateri-lgtm) |
 | Nærbø | [@erikueland95-cmd](https://github.com/erikueland95-cmd) |
 | Petah Tikva | [@inon053838-tech](https://github.com/inon053838-tech) |
+| Carlsbad, CA | [@cptjohnnyo](https://github.com/cptjohnnyo) |
+| Dublin | [@EoghanGibbons](https://github.com/EoghanGibbons) |
+| San José de las Matas | [@MrAntontv](https://github.com/MrAntontv) |
+| Nuremberg | [@Killerken41](https://github.com/Killerken41) |
+| Stavanger | [@JackRyker](https://github.com/JackRyker) |
+| Santo André | [@MateusNasc22](https://github.com/MateusNasc22) |
+| Dortmund | [@Weetzel934](https://github.com/Weetzel934) |
+| Marrakech | [@elhkhaw1-ship-it](https://github.com/elhkhaw1-ship-it) |
+| Asunción | [@carcareo](https://github.com/carcareo) |
+| Newcastle, NSW | [@jkyeoman](https://github.com/jkyeoman) |
+| Lisbon | [@davidalbertonogueira](https://github.com/davidalbertonogueira) |
+| Yekaterinburg | [@DandelionDanil](https://github.com/DandelionDanil) |
+| Coimbra | [@andrepcg](https://github.com/andrepcg) |
+| Opole | [@juzek1000](https://github.com/juzek1000) |
+| Chattanooga, TN | [@tacosauseman101](https://github.com/tacosauseman101) |
+| Orlândia, SP | [@Thiago19984](https://github.com/Thiago19984) |
 
 The toolkit and its data are free. If it's useful to you, you can support it on
 [Ko-fi](https://ko-fi.com/osyanne) (one-off tip),
