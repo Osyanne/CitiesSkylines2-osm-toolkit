@@ -1626,5 +1626,312 @@
     "tagline": "Petah Tikva and the Segula industrial zone, out to Tel Aviv, Ramat Gan and Yarkon Park",
     "locale": "es",
     "pbf_region": "asia/israel-and-palestine"
+  },
+  "carlsbad": {
+    "display_name": "Carlsbad, CA",
+    "country": "USA",
+    "country_code": "US",
+    "bbox": [
+      33.109,
+      -117.416,
+      33.234,
+      -117.232
+    ],
+    "center": [
+      33.1715,
+      -117.324
+    ],
+    "zoom": 12,
+    "tagline": "Carlsbad Village, the beaches and lagoons, up to downtown Oceanside and inland toward Vista",
+    "locale": "es",
+    "pbf_region": "north-america/us/california"
+  },
+  "dublin": {
+    "display_name": "Dublin, Ireland",
+    "country": "Ireland",
+    "country_code": "IE",
+    "bbox": [
+      53.2754,
+      -6.3882,
+      53.4043,
+      -6.173
+    ],
+    "center": [
+      53.33985,
+      -6.2806
+    ],
+    "zoom": 12,
+    "tagline": "The Liffey and the Georgian centre, from Phoenix Park to the Docklands and Dublin Bay",
+    "locale": "es",
+    "pbf_region": "europe/ireland-and-northern-ireland"
+  },
+  "sajoma": {
+    "display_name": "San José de las Matas, Dominican Republic",
+    "country": "Dominican Republic",
+    "country_code": "DO",
+    "bbox": [
+      19.326654,
+      -70.966444,
+      19.358279,
+      -70.908294
+    ],
+    "center": [
+      19.3424665,
+      -70.937369
+    ],
+    "zoom": 14,
+    "tagline": "The mountain town of San José de las Matas in the foothills of the Cordillera Central",
+    "locale": "es",
+    "pbf_region": "central-america/haiti-and-domrep"
+  },
+  "stavanger": {
+    "display_name": "Stavanger, Norway",
+    "country": "Norway",
+    "country_code": "NO",
+    "bbox": [
+      58.8924,
+      5.6041,
+      59.0211,
+      5.8532
+    ],
+    "center": [
+      58.95675,
+      5.72865
+    ],
+    "zoom": 12,
+    "tagline": "Stavanger's harbour and old town, out to the islands of Hundvåg and the Hafrsfjord shore",
+    "locale": "es",
+    "pbf_region": "europe/norway"
+  },
+  "santo_andre": {
+    "display_name": "Santo André, Brazil",
+    "country": "Brazil",
+    "country_code": "BR",
+    "bbox": [
+      -23.735,
+      -46.585,
+      -23.605,
+      -46.455
+    ],
+    "center": [
+      -23.67,
+      -46.52
+    ],
+    "zoom": 12,
+    "tagline": "Downtown Santo André with São Caetano, São Bernardo and the ABC Paulista industrial belt",
+    "locale": "es",
+    "pbf_region": "south-america/brazil/sudeste"
+  },
+  "dortmund": {
+    "display_name": "Dortmund, Germany",
+    "country": "Germany",
+    "country_code": "DE",
+    "bbox": [
+      51.44,
+      7.389,
+      51.54,
+      7.637
+    ],
+    "center": [
+      51.49,
+      7.513
+    ],
+    "zoom": 12,
+    "tagline": "The inner ring, Phoenix-See and the stadium, with the canal port to the north and the university to the west",
+    "locale": "es",
+    "pbf_region": "europe/germany/nordrhein-westfalen"
+  },
+  "marrakech": {
+    "display_name": "Marrakech, Morocco",
+    "country": "Morocco",
+    "country_code": "MA",
+    "bbox": [
+      31.565,
+      -8.056,
+      31.694,
+      -7.905
+    ],
+    "center": [
+      31.6295,
+      -7.9805
+    ],
+    "zoom": 12,
+    "tagline": "The Medina and the Koutoubia, Gueliz and Hivernage, and the neighbourhoods around them",
+    "locale": "es",
+    "pbf_region": "africa/morocco"
+  },
+  "asuncion": {
+    "display_name": "Asunción, Paraguay",
+    "country": "Paraguay",
+    "country_code": "PY",
+    "bbox": [
+      -25.3685,
+      -57.6875,
+      -25.2391,
+      -57.5451
+    ],
+    "center": [
+      -25.3038,
+      -57.6163
+    ],
+    "zoom": 12,
+    "tagline": "Asunción's historic centre and bay on the Paraguay River, out to Lambaré and Fernando de la Mora",
+    "locale": "es",
+    "pbf_region": "south-america/paraguay"
+  },
+  "newcastle_au": {
+    "display_name": "Newcastle, Australia",
+    "country": "Australia",
+    "country_code": "AU",
+    "bbox": [
+      -32.9558,
+      151.657,
+      -32.8266,
+      151.8102
+    ],
+    "center": [
+      -32.8912,
+      151.7336
+    ],
+    "zoom": 12,
+    "tagline": "Newcastle's harbour and beaches, Stockton and Kooragang Island, inland to Wallsend",
+    "locale": "es",
+    "pbf_region": "australia-oceania/australia"
+  },
+  "lisbon": {
+    "display_name": "Lisbon, Portugal",
+    "country": "Portugal",
+    "country_code": "PT",
+    "bbox": [
+      38.689262,
+      -9.29821,
+      38.800119,
+      -9.09153
+    ],
+    "center": [
+      38.7446905,
+      -9.19487
+    ],
+    "zoom": 12,
+    "tagline": "Lisbon's hills and the Tagus waterfront, from Belém and Monsanto to Parque das Nações",
+    "locale": "es",
+    "pbf_region": "europe/portugal"
+  },
+  "yekaterinburg": {
+    "display_name": "Yekaterinburg, Russia",
+    "country": "Russia",
+    "country_code": "RU",
+    "bbox": [
+      56.76,
+      60.49,
+      56.92,
+      60.7
+    ],
+    "center": [
+      56.84,
+      60.595
+    ],
+    "zoom": 12,
+    "tagline": "Central Yekaterinburg on the Iset River and its ponds, from Uralmash in the north to the southern districts",
+    "locale": "es",
+    "pbf_region": "russia/ural-fed-district"
+  },
+  "coimbra": {
+    "display_name": "Coimbra, Portugal",
+    "country": "Portugal",
+    "country_code": "PT",
+    "bbox": [
+      40.173496,
+      -8.49432,
+      40.239964,
+      -8.364716
+    ],
+    "center": [
+      40.20673,
+      -8.429518
+    ],
+    "zoom": 13,
+    "tagline": "The university hill and the old town above the Mondego, with Santa Clara on the south bank",
+    "locale": "es",
+    "pbf_region": "europe/portugal"
+  },
+  "opole": {
+    "display_name": "Opole, Poland",
+    "country": "Poland",
+    "country_code": "PL",
+    "bbox": [
+      50.611567,
+      17.829437,
+      50.726459,
+      18.022385
+    ],
+    "center": [
+      50.669013,
+      17.925911
+    ],
+    "zoom": 12,
+    "tagline": "Opole's old town and Pasieka island on the Oder, with the districts around them",
+    "locale": "es",
+    "pbf_region": "europe/poland/opolskie"
+  },
+  "chattanooga": {
+    "display_name": "Chattanooga, TN",
+    "country": "USA",
+    "country_code": "US",
+    "bbox": [
+      34.967562,
+      -85.378876,
+      35.130579,
+      -85.14267
+    ],
+    "center": [
+      35.0490705,
+      -85.260773
+    ],
+    "zoom": 12,
+    "tagline": "Downtown Chattanooga on the Tennessee River, Lookout Mountain and the Georgia side down to Rossville",
+    "locale": "es",
+    "pbf_region": [
+      "north-america/us/tennessee",
+      "north-america/us/georgia"
+    ]
+  },
+  "nuremberg": {
+    "display_name": "Nuremberg, Germany",
+    "country": "Germany",
+    "country_code": "DE",
+    "bbox": [
+      49.417618,
+      10.85844,
+      49.488702,
+      11.295919
+    ],
+    "center": [
+      49.45316,
+      11.0771795
+    ],
+    "zoom": 11,
+    "tagline": "The walled Altstadt on the Pegnitz, out to Fürth in the west and Röthenbach in the east",
+    "locale": "es",
+    "pbf_region": "europe/germany/bayern/mittelfranken"
+  },
+  "orlandia_sp_brazil": {
+    "display_name": "Orlândia, SP",
+    "country": "Brazil",
+    "country_code": "BR",
+    "bbox": [
+      -20.77,
+      -47.94,
+      -20.67,
+      -47.83
+    ],
+    "center": [
+      -20.72,
+      -47.885
+    ],
+    "zoom": 13,
+    "tagline": "The grid of Orlândia in northern São Paulo state, with the sugarcane fields around it",
+    "locale": "es",
+    "pbf_region": "south-america/brazil/sudeste"
   }
 }

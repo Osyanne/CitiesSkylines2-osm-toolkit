@@ -68,6 +68,7 @@ COUNTRY_TO_REGION = {
     "USA": "north-america",
     "Canada": "north-america",
     "Mexico": "north-america",
+    "Dominican Republic": "north-america",
     # Europe
     "Netherlands": "europe",
     "Norway": "europe",
@@ -95,6 +96,7 @@ COUNTRY_TO_REGION = {
     "Argentina": "south-america",
     "Chile": "south-america",
     "Colombia": "south-america",
+    "Paraguay": "south-america",
     # Asia (placeholder for future)
     "Japan": "asia",
     "China": "asia",
@@ -108,6 +110,8 @@ COUNTRY_TO_REGION = {
     "Singapore": "asia",
     "United Arab Emirates": "asia",
     "Israel": "asia",
+    # Africa
+    "Morocco": "africa",
     # Oceania
     "Australia": "oceania",
 }

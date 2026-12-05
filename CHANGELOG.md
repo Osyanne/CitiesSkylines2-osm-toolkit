@@ -32,7 +32,63 @@ follows [Semantic Versioning](https://semver.org/).
   zone, out to Tel Aviv, Ramat Gan, Bnei Brak and Yarkon Park: 124,472
   polygons and 222 vector tiles, using the requested bounding box. Requested by
   @inon053838-tech (#146).
-- The collection now covers **83 cities in 34 countries**.
+- **Carlsbad, USA**: zoning for Carlsbad Village, the beaches and lagoons, up to
+  downtown Oceanside and inland toward Vista: 72,737 polygons and 97 vector
+  tiles, using the requested bounding box. Requested by @cptjohnnyo (#149).
+- **Dublin, Ireland**: zoning for the Liffey and the Georgian centre, from Phoenix
+  Park to the Docklands and Dublin Bay: 188,454 polygons and 194 vector tiles,
+  using the requested bounding box. Requested by @EoghanGibbons (#150).
+- **San José de las Matas, Dominican Republic**: zoning for the mountain town in
+  the foothills of the Cordillera Central: 306 polygons and 16 vector tiles,
+  using the requested bounding box. OpenStreetMap has little land use mapped
+  there. Requested by @MrAntontv (#151).
+- **Nuremberg, Germany**: zoning for the walled Altstadt on the Pegnitz, out to
+  Fürth in the west and Röthenbach in the east: 85,788 polygons and 186 vector
+  tiles, using the requested bounding box (its longitudes came wrapped, -349 for
+  11, and were unwrapped). Requested by @Killerken41 (#152).
+- **Stavanger, Norway**: zoning for the harbour and old town, out to Hundvåg and
+  the Hafrsfjord shore: 40,296 polygons and 191 vector tiles, using the
+  requested bounding box. Requested by @JackRyker (#153).
+- **Santo André, Brazil**: zoning for downtown Santo André with São Caetano, São
+  Bernardo and the ABC Paulista industrial belt: 85,514 polygons and 94 vector
+  tiles, using the requested bounding box. Requested by @MateusNasc22 (#154).
+- **Dortmund, Germany**: zoning for the inner ring, Phoenix-See and the stadium,
+  with the canal port and the university: 94,613 polygons and 171 vector tiles,
+  using the requested bounding box. Requested by @Weetzel934 (#155).
+- **Marrakech, Morocco**: zoning for the Medina, Gueliz and Hivernage and the
+  neighbourhoods around them: 48,822 polygons and 111 vector tiles, using the
+  requested bounding box. Requested by @elhkhaw1-ship-it (#156).
+- **Asunción, Paraguay**: zoning for the historic centre and the bay on the
+  Paraguay River, out to Lambaré and Fernando de la Mora: 166,654 polygons and
+  108 vector tiles, using the requested bounding box. Requested by @carcareo (#157).
+- **Newcastle, Australia**: zoning for the harbour and beaches, Stockton and
+  Kooragang Island, inland to Wallsend: 18,340 polygons and 89 vector tiles,
+  using the requested bounding box. Requested by @jkyeoman (#158).
+- **Lisbon, Portugal**: zoning for the hills and the Tagus waterfront, from Belém
+  and Monsanto to Parque das Nações: 98,910 polygons and 113 vector tiles, using
+  the requested bounding box (it came in lon/lat order and was flipped).
+  Requested by @davidalbertonogueira (#160).
+- **Yekaterinburg, Russia**: zoning for the centre on the Iset River and its
+  ponds, from Uralmash to the southern districts: 34,682 polygons and 213 vector
+  tiles, using the requested bounding box (its corners came swapped and were
+  reordered). Requested by @DandelionDanil (#161).
+- **Coimbra, Portugal**: zoning for the university hill and the old town above
+  the Mondego, with Santa Clara on the south bank: 15,163 polygons and 62 vector
+  tiles, using the requested bounding box. Requested by @andrepcg (#162).
+- **Opole, Poland**: zoning for the old town and Pasieka island on the Oder, with
+  the districts around them: 28,718 polygons and 139 vector tiles, using the
+  requested bounding box (it came in lon/lat order and was flipped). Requested
+  by @juzek1000 (#163).
+- **Chattanooga, USA**: zoning for downtown on the Tennessee River, Lookout
+  Mountain and the Georgia side down to Rossville, read from both the Tennessee
+  and Georgia extracts: 62,317 polygons and 167 vector tiles, using the
+  requested bounding box (it came in lon/lat order and was flipped). Requested
+  by @tacosauseman101 (#164).
+- **Orlândia, Brazil**: zoning for the town in northern São Paulo state and the
+  fields around it: 4,781 polygons and 33 vector tiles. The request had no
+  bounding box, so this one is about 11 km a side around the town. OpenStreetMap
+  has little land use mapped there. Requested by @Thiago19984 (#148).
+- The collection now covers **99 cities in 38 countries**.
 
 - **A visit counter on the site**, with [GoatCounter](https://www.goatcounter.com),
   which sets no cookies and stores no personal data. It counts the landing and
