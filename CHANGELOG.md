@@ -6,6 +6,8 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [v3.7.0] — 2026-12-06 — Tall buildings no longer zoned as industry, plus 22 new cities
+
 ### Added
 
 - **Ottawa, Canada**: zoning for Parliament Hill, the Rideau Canal and the city
