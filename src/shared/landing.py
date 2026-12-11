@@ -91,6 +91,7 @@ COUNTRY_TO_REGION = {
     "Ireland": "europe",
     "Sweden": "europe",
     "Hungary": "europe",
+    "Latvia": "europe",
     # South America
     "Brazil": "south-america",
     "Argentina": "south-america",

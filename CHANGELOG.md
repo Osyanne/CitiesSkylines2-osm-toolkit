@@ -6,6 +6,14 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- **Riga, Latvia**: zoning for Old Riga and the art nouveau quarter on the
+  Daugava, with Ķīpsala and Pārdaugava across the river: 53,230 polygons and
+  232 vector tiles, using the requested bounding box. Requested by
+  @polspeter2504-dotcom (#167).
+- The collection now covers **100 cities in 39 countries**.
+
 ## [v3.7.0] — 2026-12-06 — Tall buildings no longer zoned as industry, plus 22 new cities
 
 ### Added

@@ -29,7 +29,7 @@ El mapa es una referencia para construir: no pone las zonas en el juego por vos.
 
 ## Ciudades
 
-**99 ciudades** en 38 países, listas para explorar en el navegador sin instalar nada:
+**100 ciudades** en 39 países, listas para explorar en el navegador sin instalar nada:
 
 **https://osyanne.github.io/CitiesSkylines2-osm-toolkit/**
 
@@ -115,6 +115,7 @@ El mapa es una referencia para construir: no pone las zonas en el juego por vos.
 | Recife | Brasil | Zonificación |
 | Reims | Francia | Zonificación |
 | Reston, VA | EE. UU. | Zonificación |
+| Riga | Letonia | Zonificación |
 | Roscommon | Irlanda | Zonificación |
 | Róterdam | Países Bajos | Zonificación |
 | Sacramento, CA | EE. UU. | Zonificación |
@@ -694,6 +695,7 @@ Salvo las primeras, cada ciudad del sitio está porque alguien la pidió.
 | Opole | [@juzek1000](https://github.com/juzek1000) |
 | Chattanooga, TN | [@tacosauseman101](https://github.com/tacosauseman101) |
 | Orlândia, SP | [@Thiago19984](https://github.com/Thiago19984) |
+| Riga | [@polspeter2504-dotcom](https://github.com/polspeter2504-dotcom) |
 
 La herramienta y sus datos son gratis. Si te sirve, podés apoyarla en
 [Ko-fi](https://ko-fi.com/osyanne) (aporte único),
