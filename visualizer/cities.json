@@ -1933,5 +1933,24 @@
     "tagline": "The grid of Orlândia in northern São Paulo state, with the sugarcane fields around it",
     "locale": "es",
     "pbf_region": "south-america/brazil/sudeste"
+  },
+  "riga": {
+    "display_name": "Riga, Latvia",
+    "country": "Latvia",
+    "country_code": "LV",
+    "bbox": [
+      56.85,
+      24.0,
+      57.0,
+      24.25
+    ],
+    "center": [
+      56.925,
+      24.125
+    ],
+    "zoom": 12,
+    "tagline": "Old Riga and the art nouveau quarter on the Daugava, with Ķīpsala and Pārdaugava across the river",
+    "locale": "es",
+    "pbf_region": "europe/latvia/latvia"
   }
 }
