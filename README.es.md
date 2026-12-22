@@ -29,7 +29,7 @@ El mapa es una referencia para construir: no pone las zonas en el juego por vos.
 
 ## Ciudades
 
-**100 ciudades** en 39 países, listas para explorar en el navegador sin instalar nada:
+**102 ciudades** en 40 países, listas para explorar en el navegador sin instalar nada:
 
 **https://osyanne.github.io/CitiesSkylines2-osm-toolkit/**
 
@@ -47,6 +47,7 @@ El mapa es una referencia para construir: no pone las zonas en el juego por vos.
 | Bacău | Rumania | Zonificación |
 | Beverlo | Bélgica | Zonificación |
 | Białystok | Polonia | Zonificación |
+| Biskek | Kirguistán | Zonificación |
 | Bremen | Alemania | Zonificación |
 | Budapest | Hungría | Zonificación |
 | Buenos Aires | Argentina | Zonificación |
@@ -102,6 +103,7 @@ El mapa es una referencia para construir: no pone las zonas en el juego por vos.
 | Minneapolis, MN | EE. UU. | Zonificación, calles, servicios, transporte, zonificación oficial, infraestructura |
 | Munich | Alemania | Zonificación |
 | Nærbø | Noruega | Zonificación |
+| Nantes | Francia | Zonificación |
 | New York, NY | EE. UU. | Zonificación |
 | Newcastle, NSW | Australia | Zonificación |
 | Nuremberg | Alemania | Zonificación |
@@ -696,6 +698,8 @@ Salvo las primeras, cada ciudad del sitio está porque alguien la pidió.
 | Chattanooga, TN | [@tacosauseman101](https://github.com/tacosauseman101) |
 | Orlândia, SP | [@Thiago19984](https://github.com/Thiago19984) |
 | Riga | [@polspeter2504-dotcom](https://github.com/polspeter2504-dotcom) |
+| Bishkek | [@Zaika1234](https://github.com/Zaika1234) |
+| Nantes | [@Ynryo](https://github.com/Ynryo) |
 
 La herramienta y sus datos son gratis. Si te sirve, podés apoyarla en
 [Ko-fi](https://ko-fi.com/osyanne) (aporte único),

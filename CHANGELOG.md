@@ -12,7 +12,14 @@ follows [Semantic Versioning](https://semver.org/).
   Daugava, with Ķīpsala and Pārdaugava across the river: 53,230 polygons and
   232 vector tiles, using the requested bounding box. Requested by
   @polspeter2504-dotcom (#167).
-- The collection now covers **100 cities in 39 countries**.
+- **Bishkek, Kyrgyzstan**: zoning for the Soviet street grid of the centre, the
+  railway that splits it and the newer districts on every side: 95,751 polygons
+  and 152 vector tiles, using the requested bounding box. Requested by
+  @Zaika1234 (#169).
+- **Nantes, France**: zoning for the old centre and the Île de Nantes on the
+  Loire, with Rezé and Saint-Herblain around it: 116,223 polygons and 168 vector
+  tiles, using the requested bounding box. Requested by @Ynryo (#170).
+- The collection now covers **102 cities in 40 countries**.
 
 ## [v3.7.0] — 2026-12-06 — Tall buildings no longer zoned as industry, plus 22 new cities
 
