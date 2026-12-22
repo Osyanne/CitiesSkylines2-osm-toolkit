@@ -111,6 +111,7 @@ COUNTRY_TO_REGION = {
     "Singapore": "asia",
     "United Arab Emirates": "asia",
     "Israel": "asia",
+    "Kyrgyzstan": "asia",
     # Africa
     "Morocco": "africa",
     # Oceania
